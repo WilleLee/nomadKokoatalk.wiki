@@ -48,9 +48,47 @@ Of these three languages, HTML, CSS, and JavaScript, the only programming langua
 
 It is very simple to code in HTML. What makes it easy is the purpose of the HTML, which is to tell the browser basically what is what.
 
-(<HTML tag starts here> a content of the HTML tag </HTML tag finishes here>)
+`<HTML tag starts here> a content of the HTML tag </HTML tag finishes here>`
 
-If we'd put the codes in the right place and remember the tags, the browser would show the contents in an expected way.
+If we'd put the codes in the right place and remember the tags, the browser would show the contents in the expected form.
 
-(<h1>THE MOST IMPORTANT TITLE</h1>)
+`h1>THE MOST IMPORTANT TITLE</h1>`
+
+### Tag Attributes
+
+Most tags require additional information to operate properly, which is called **Tag Attributes**.
+
+`<a href="http://google.com">Go to google.com</a>`
+
+### Rules of Structuring HTML Files
+
+`<!DOCTYPE html> <!--this document is written in HTML-->`
+
+`<html lang="en"> <head>invisible settings of the page</head> <body>contents that are visible for clients</body> </html>`
+
+#### Head
+
+Invisible settings for the website must be included in the head tag, whereas the body tag must consist of all the visible components of the website.
+
+`<title>Home - My First Website</title>`
+
+The title tag contains the title of the website, which can be found on the tab.
+
+`<meta name="description" content="This is my website." />`
+
+The meta tag has two different attributes, name and content.
+
+`<meta charset="utf-8" />`
+
+### Tags
+
+#### Forms
+
+Everything should be inside the form tag.
+
+#### Semantic HTML
+
+Non-semantic tags such as div do not give any meaning by themselves.
+
+Developers would better use semantic tags to describe the document and contents clearly.
 
