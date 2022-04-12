@@ -92,3 +92,28 @@ Non-semantic tags such as div do not give any meaning by themselves.
 
 Developers would better use semantic tags to describe the document and contents clearly.
 
+## CSS
+
+, which is a style language.
+
+Then how could we write CSS files?
+
+`selector { property name: property value; }`
+
+### Cascading Order
+
+The reason why it's named "Cascading Style Sheet" is that it is read from top to bottom.
+
+`h1 {color: yellowgreen; color: black; ... color: tomato}`
+
+The h1 will be in tomato, because of the order of the cascading system.
+
+### Boxes (Blocks and Inlines)
+
+All the websites consist of BOXes and any sort of boxes, such as div, header, or main, doesn't allow anything to be located next to them.
+
+These kinds of boxes are called "blocks", while different sorts of boxes that allow other contents next to them are "inlines", which means "in the same line".
+
+Boxes have three properties, margin, border, and padding.
+
+Margin is space outside the border of a box.
