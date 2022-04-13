@@ -114,6 +114,27 @@ All the websites consist of BOXes and any sort of boxes, such as div, header, or
 
 These kinds of boxes are called "blocks", while different sorts of boxes that allow other contents next to them are "inlines", which means "in the same line".
 
+Inlines don't have height and width as well as margin-top and margin-bottom.
+
+If it is needed to give such property to inline contents, those must be changed into blocks.
+
 Boxes have three properties, margin, border, and padding.
 
 Margin is space outside the border of a box.
+
+collapsing margin
+
+When the border of a box is the same as that of another box, their margins become collapsed, which is called "collapsing margins" and it happens vertically only.
+
+### Paddings and IDs
+
+Padding is space inside the border of a box.
+
+To differentiate multiple boxes collapsed by each other, IDs could be given to each of them, since the ID is a unique selector and one content may have only one ID.
+
+### Classes
+
+What if we want to apply the same style to multiple contents?
+
+Here comes classes in CSS.
+
