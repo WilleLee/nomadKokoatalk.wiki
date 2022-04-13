@@ -138,3 +138,23 @@ What if we want to apply the same style to multiple contents?
 
 Here comes classes in CSS.
 
+### inline-block
+
+Contents that are "block" cannot be placed next to each other, while contents that are "inline" do not have any width or height.
+
+Thus, if we want to create contents that have width and height as well as can be repeated in a same line, it can be solved by putting "inline-block" into the display.
+
+But the inline-block property doesn't support the responsive web.
+
+Here comes flex-box!
+
+### Flexbox
+
+Flexbox requires following the three rules below.
+
+1. You do not talk to the children but talk to the parent only.
+
+2. Flex container (the parent) gets the main axis and the cross axis. The default value of the former is horizontal, the latter vertical, which are, of course, able to be changed by flex-direction.
+
+3. The order of a flex container can be defined in its main axis using justify-content, and in its cross axis using align-items.
+
