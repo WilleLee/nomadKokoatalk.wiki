@@ -20,7 +20,7 @@ the important thing is ...
 
 nobody understands those text files.
 
-Only browsers receive and understand those codes so that the codes become an understandable page.
+Only browsers receive and understand those codes in order to build an understandable page.
 
 ### What is HTML?
 
@@ -142,7 +142,7 @@ Here comes classes in CSS.
 
 Contents that are "block" cannot be placed next to each other, while contents that are "inline" do not have any width or height.
 
-Thus, if we want to create contents that have width and height as well as can be repeated in a same line, it can be solved by putting "inline-block" into the display.
+Thus, if we want to create contents that have width and height as well as can be repeated in the same line, it can be solved by putting "inline-block" into the display.
 
 But the inline-block property doesn't support the responsive web.
 
@@ -152,9 +152,26 @@ Here comes flex-box!
 
 Flexbox requires following the three rules below.
 
-1. You do not talk to the children but talk to the parent only.
+1. You do not modify the children but the parental content only.
 
-2. Flex container (the parent) gets the main axis and the cross axis. The default value of the former is horizontal, the latter vertical, which are, of course, able to be changed by flex-direction.
+2. Flex container (the parent) gets the "main axis" and the "cross axis". The default value of the former is horizontal, the latter vertical, which are, of course, able to be changed by flex-direction.
 
-3. The order of a flex container can be defined in its main axis using justify-content, and in its cross axis using align-items.
+3. The order of a flex container can be defined in its "main axis" using justify-content and in its "cross axis" using align-items.
 
+### Position
+
+Using position doesn't aim at building actual layouts, but rather at modifying contents' positions in a smaller case.
+
+#### position: fixed;
+
+The position of content can be **fixed** on the specific location related to the browser.
+
+#### position: relative;
+
+"position: relative" modifies the position of content based on its initial location.
+
+#### position: absolute;
+
+Contents that have the absolute position receive their locational information regarding the closest "relative" parental content.
+
+### Pseudo Selectors
