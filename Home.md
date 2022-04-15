@@ -20,7 +20,7 @@ the important thing is ...
 
 nobody understands those text files.
 
-Only browsers receive and understand those codes in order to build an understandable page.
+Only browsers receive and understand those codes to build an understandable page.
 
 ### What is HTML?
 
@@ -175,3 +175,55 @@ The position of content can be **fixed** on the specific location related to the
 Contents that have the absolute position receive their locational information regarding the closest "relative" parental content.
 
 ### Pseudo Selectors
+
+Pseudo selectors are the way to point out specific elements in detail, other than the three kinds of using selectors below.
+
+* just writing a tag name
+
+* '.' + class name
+
+* '#' + id name
+
+`div:first-child {background-color: tomato;}`
+
+`div:last-child {background-color: teal;}`
+
+`span:nth-child(even) {background-color: skyblue;}`
+
+`span:nth-child(3n + 1) {background-color: skyblue;}`
+
+`div>span {text-decoration: underline;} /*choose direct children of div*/`
+
+`p+span {text-decoration: underline;} /*choose one brother that is right next to p*/`
+
+`p~span {text-decoration: underline;} /*can be used though the span is not right next to p*/`
+
+`input:required {border: 1px solid tomato;}`
+
+`input[type="password"] {background-color: teal;}`
+
+`input[placeholder~="name"] /*inputs that contain "name" inside their placeholder attribute.*/`
+
+`a[href$=".org"] {font-style: italic;} /*anchors that contain ".org" at the end of their href attribute*/`
+
+### States
+
+#### :active
+
+When the content is being clicked.
+
+#### :hover
+
+When the pointer is over the content.
+
+#### :focus
+
+When the content is selected by keyboard controls.
+
+#### :visited
+
+When the anchor is already visited before.
+
+#### :focus-within
+
+When the container content has a child that is focused.
