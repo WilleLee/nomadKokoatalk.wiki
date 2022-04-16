@@ -227,3 +227,47 @@ When the anchor is already visited before.
 #### :focus-within
 
 When the container content has a child that is focused.
+
+### Custom Property
+
+You can save specific properties into variables called custom properties in CSS to minimize steps in editing the same codes.
+
+`:root {--main-color: #efac34; --default-border: 1px solid var(--main-color);}`
+
+`p {background-color: var(--main-color); color: white; border: var(--default-border);}`
+
+### Transitions
+
+Transition in CSS is how to change one state of the content to another, which is very useful if the content contains varied states in regard to its pseudo selectors.
+
+`/* ... */ transition: all 0.2s ease-in-out; /* ... */`
+
+Transitions can be set with 3 values.
+
+1. the content to apply the transition (all? background-color? border?)
+
+2. the duration of the change
+
+3. ease-in function or you can customize the function using cubic-bezier.
+
+### Transformations
+
+Transformation gives contents 3D movements, which doesn't affect any other container or neighboring contents.
+
+The important thing is that transformations can collaborate with transitions.
+
+`img {/* ... */ transition: transform 5s ease-in-out;}`
+
+`img:hover {transform: rotateZ(90deg);}`
+
+### Animations
+
+In order to build some repetitive transformations, it'd be more effective to use animation frames.
+
+`@keyframes coinFlip { from { transform: rotateX(0deg); } to { transform: rotateX(360deg); } } /*save the repetitive animation here*/`
+
+`img { /* ... */ animation: coinFlip 5s ease-in-out infinite} /*you can make the animation be repeated infinitely if needed*/`
+
+And you can also add more steps to the animation by percentage.
+
+`@keyframes coinFlip { 0% { transfrom: translateX(0px); } 50% { transform: translateX(100px); } 100% { transform: translateX(0px); } }`
