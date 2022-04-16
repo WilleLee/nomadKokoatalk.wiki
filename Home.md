@@ -238,7 +238,7 @@ You can save specific properties into variables called custom properties in CSS 
 
 ### Transitions
 
-Transition in CSS is how to change one state of the content to another, which is very useful if the content contains varied states in regard to its pseudo selectors.
+Transition in CSS is how to change one state of the content to another, which is very useful if the content contains varied states regarding its pseudo selectors.
 
 `/* ... */ transition: all 0.2s ease-in-out; /* ... */`
 
@@ -262,7 +262,7 @@ The important thing is that transformations can collaborate with transitions.
 
 ### Animations
 
-In order to build some repetitive transformations, it'd be more effective to use animation frames.
+To build some repetitive transformations, it'd be more effective to use animation frames.
 
 `@keyframes coinFlip { from { transform: rotateX(0deg); } to { transform: rotateX(360deg); } } /*save the repetitive animation here*/`
 
@@ -271,3 +271,13 @@ In order to build some repetitive transformations, it'd be more effective to use
 And you can also add more steps to the animation by percentage.
 
 `@keyframes coinFlip { 0% { transfrom: translateX(0px); } 50% { transform: translateX(100px); } 100% { transform: translateX(0px); } }`
+
+### Media Queries: Building Responsive Webs
+
+Media queries help you to build contents that are responsive to the state of the screen your clients view.
+
+`@media screen and (min-width: 600px) and (max-width: 700px) { div {background-color: teal;} }`
+
+If it is required to change the CSS of the printed page, you can use "@media print {}".
+
+`@media print { .navigator { background-color: none; } }`
