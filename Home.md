@@ -281,3 +281,17 @@ Media queries help you to build contents that are responsive to the state of the
 If it is required to change the CSS of the printed page, you can use "@media print {}".
 
 `@media print { .navigator { background-color: none; } }`
+
+## Git
+
+### What is Git?
+
+Codes are just texts, and texts are not easy to control.
+
+Git helps you to track changes in codes, which means that using Git enables us to access multiple versions of a file.
+
+Since Git sees files in binary format, it's possible to access all kinds of files using Git.
+
+### GitHub
+
+While Git is a version control system that keeps tracking our files, GitHub is where we actually upload those files.
